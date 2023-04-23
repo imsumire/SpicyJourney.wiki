@@ -24,6 +24,8 @@ The two characters of the game are also worked, with the motivation of Hana that
 
 Finally, the game's art direction has been designed to be as rich in detail as possible, with Hana's design and the sprites of the natural elements being highly crafted. Players can discover a colorful and relaxing world, where every detail has been thought of to bring this universe to life.
 
+https://asherkaye.medium.com/the-immersive-realism-of-studio-ghibli-cc51d552dc4a
+
 ## Ghibli music
 
 <img src="https://static01.nyt.com/images/2022/08/13/arts/12ghibli-composer1/12ghibli-composer1-superJumbo.jpg" alt="Joe Hisaishi's" align=right width=200px>
